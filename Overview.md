@@ -1,15 +1,13 @@
 Here, we show how to design and perform BFG-PCA experiments.
 
 ## Overview
-- Designing the space
+1. Designing the space
+> hogehoge
+1. Prepare the barcoded expression vectors
 
-- Prepare the barcoded expression vectors
+1. Estimate the required experiment scale
 
-- Estimate the required experiment scale
-
-- BFG-PCA screening
-    hoge
-hoge
+1. BFG-PCA screening
 
 
 
