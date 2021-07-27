@@ -2,7 +2,7 @@ Here, we show how to design and perform BFG-PCA experiments.
 
 ## Overview
 1. Designing the space
-> hogehoge
+    > hogehoge
 1. Prepare the barcoded expression vectors
 
 1. Estimate the required experiment scale
