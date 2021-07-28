@@ -1,6 +1,6 @@
 Here, we show how to design and perform BFG-PCA experiments.
 
-## Overview
+## Table of contents
 1. Designing the space
     > hogehoge
 1. Prepare the barcoded expression vectors
@@ -8,15 +8,15 @@ Here, we show how to design and perform BFG-PCA experiments.
 1. Estimate the required experiment scale
 
 1. BFG-PCA screening
-    1. Haploid cell culture
-    2. En masse mating
-    3. Diploid selection
-    4. Selection
-    5. Dox induction
-    6. Plasmid prep
-    7. Library PCR
-    8. Sequencing run
-    9. Data analysis
+    - Haploid cell culture
+    - En masse mating
+    - Diploid selection
+    - Selection
+    - Dox induction
+    - Plasmid prep
+    - Library PCR
+    - Sequencing run
+    - Data analysis
         - Barcode calling
         - Normalization
         - Performance measure
