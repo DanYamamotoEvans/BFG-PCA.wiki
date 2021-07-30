@@ -18,6 +18,10 @@ This notebook will help you plot the data you obtained from the BFG screening. P
 
 ***
 
+# Inputs to prepare 
+
+***
+
 
 # Barcode calling
 
