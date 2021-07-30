@@ -1,6 +1,7 @@
 Here, we show how to design and perform BFG-PCA experiments.
 
-# ==Under construction ==
+# == This is still under construction ==
+# == The protocol may be deposited elsewhere ==
 ## Table of contents
 (Steps where multiple approaches are possible based on preference is shown as a,b,..)
 
