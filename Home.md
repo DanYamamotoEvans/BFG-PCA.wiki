@@ -2,6 +2,9 @@ Here, we show how to design and perform BFG-PCA experiments.
 
 # ==Under construction ==
 ## Table of contents
+(Steps where multiple approaches are possible based on preference is shown as a,b,..)
+
+
 1. Designing the space
     - Controls
     - Target space 
