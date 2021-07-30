@@ -1,5 +1,5 @@
 # Overview
-This page describes step-by-step details of the data analysis BFG-PCA script.
+This page describes step-by-step details of the data analysis BFG-PCA script, and required inputs.
 There are four major steps to analyze BFG-PCA data from raw fastq files.
 A dedicated jupyter-notebook is prepared in the [GitHub repository](https://github.com/DanYamamotoEvans/BFG-PCA) for each of the four steps. 
 
@@ -14,3 +14,25 @@ A dedicated jupyter-notebook is prepared in the [GitHub repository](https://gith
 
 - Visualization
 > This notebook will help you plot the data you obtained from the BFG screening. Please go to the visualization page in the wiki for more details on the plots.
+
+
+***
+Input files 
+
+***
+
+# Barcode calling
+
+***
+
+# Normalization
+
+***
+
+# Performance measure
+
+***
+
+# Visualization
+
+***
