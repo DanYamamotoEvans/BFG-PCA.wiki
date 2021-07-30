@@ -9,8 +9,8 @@ Here, we show how to design and perform BFG-PCA experiments.
     - Available resources
     - Preparing pENTRY clones
     - Preparing barcoded destination vectors
-        - Random barcoding of destination vectors
-        - RCP-PCR        
+        1. Random barcoding of destination vectors
+        2. RCP-PCR        
     - Strategies to create barcoded expression vectors 
         1. One-by-one LR cloning
         2. _En masse_ LR followed by identification
