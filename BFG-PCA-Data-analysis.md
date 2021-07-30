@@ -14,23 +14,3 @@ Based on the normalized scores, this notebook computes the agreement against the
 
 - Visualization
 This notebook will help you plot the data you obtained from the BFG screening. Please go to the visualization page in the wiki for more details on the plots.
-
-
-***
-
-# Inputs to prepare 
-
-***
-
-
-# Barcode calling
-
-
-
-***
-
-# Normalization
-
-***
-
-# Visualization
