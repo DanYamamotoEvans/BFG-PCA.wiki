@@ -28,6 +28,7 @@
     - Library PCR
     - Sequencing run
     - Data analysis
+        - Inputs to prepare
         - Barcode calling
         - Normalization
         - Performance measure
