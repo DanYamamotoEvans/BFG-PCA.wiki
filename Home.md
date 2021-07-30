@@ -2,6 +2,7 @@ Here, we show how to design and perform BFG-PCA experiments.
 
 # == This is still under construction ==
 ## Table of contents
+A detailed protocol will be shared elsewhere, and linked here as soon as it is available.
 
 1. Estimate the required experiment scale
     - Monte-Carlo Simulation
