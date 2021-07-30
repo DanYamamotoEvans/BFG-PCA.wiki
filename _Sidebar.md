@@ -4,8 +4,8 @@
     - Monte-Carlo Simulation
 
 1. BFG-PCA data analysis
-        - Inputs to prepare
-        - Barcode calling
-        - Normalization
-        - Performance measure
-        - Visualization
+    - Inputs to prepare
+    - Barcode calling
+    - Normalization
+    - Performance measure
+    - Visualization
