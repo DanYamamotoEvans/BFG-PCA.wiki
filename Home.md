@@ -4,8 +4,20 @@ Here, we show how to design and perform BFG-PCA experiments.
 ## Table of contents
 1. Designing the space
     > hogehoge
-1. Prepare the barcoded expression vectors
+1. Preparing the barcoded expression vectors
+    - Available resources
+    - Strategies to create barcoded expression vectors 
+        1. One-by-one LR cloning
+        2. En masse LR followed by identification
+        3. In Yeast Assembly based barcoding
+    - Preparing pENTRY clones
+    - Preparing barcoded destination vectors
+        - Random barcoding of destination vectors
+        - RCP-PCR        
+    - LR cloning
 
+    
+  
 1. Estimate the required experiment scale
 
 1. BFG-PCA screening
