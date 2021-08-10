@@ -1,5 +1,7 @@
 ## Table of contents
-      
+  
+1. [Lab requirements](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/Lab-requirements)
+    
 1. [Monte-Carlo Simulation](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/Monte-Carlo-Simultion)
 
 1. [BFG-PCA data analysis](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis)
