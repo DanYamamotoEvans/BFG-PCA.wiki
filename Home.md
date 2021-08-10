@@ -12,3 +12,8 @@ Here, we show how to design and perform BFG-PCA experiments.
     - Normalization
     - Performance measure
     - Visualization
+
+1. Running the scripts with test data
+1. Preparing inputs for your own dataset
+    - Barcode database
+    - Multiplex tag information
