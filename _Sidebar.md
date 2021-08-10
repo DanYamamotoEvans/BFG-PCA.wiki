@@ -4,8 +4,8 @@
     - Monte-Carlo Simulation
 
 1. [BFG-PCA data analysis](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis)
-    - Preparing the inputs
-    - Barcode calling
-    - Normalization
-    - Performance measure
-    - Visualization
+    - [Preparing the inputs](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis#preparing-the-inputs)
+    - [Barcode calling](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis#barcode-calling)
+    - [Normalization](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis#normalization)
+    - [Performance measure](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis#performance-measure)
+    - [Visualization](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/BFG-PCA-Data-analysis#visualzation)
