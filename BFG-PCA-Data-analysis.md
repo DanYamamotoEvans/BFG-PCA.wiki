@@ -17,7 +17,7 @@ A dedicated jupyter-notebook is prepared in the [GitHub repository](https://gith
 
 
 ***
-Input files 
+# Preparing the Inputs 
 
 ***
 
