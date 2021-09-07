@@ -2,10 +2,10 @@
 
 ## Equipments
 * Standard facility for bacteria and yeast cell biology
-        * Autoclave
-        * Sterile environment
-        * Shaking incubator (which can incubate 2L flasks at >200rpm)
-        * qPCR
+    * Autoclave
+    * Sterile environment
+    * Shaking incubator (which can incubate 2L flasks at >200rpm)
+    * qPCR
        
 ## Materials and reagents
 * Entry clones of interest.
