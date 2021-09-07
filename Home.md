@@ -6,7 +6,7 @@ A detailed protocol of the experimental procedures will be shared elsewhere, and
 
 - [Lab requirements](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/Lab-requirements)
     
-(Under construction) This page will detail the lab requirements to perform BFG-PCA screenings and analysis.
+This page will detail the lab requirements to perform BFG-PCA screenings.
     
 - [Monte-Carlo Simulation](https://github.com/DanYamamotoEvans/BFG-PCA/wiki/Monte-Carlo-Simultion)
         
