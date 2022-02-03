@@ -1,1 +1,0 @@
-BFG-PCA Wiki    _Last modified on Aug 10<sup>th</sup>, 2021 by Daniel Evans-Yamamoto_
