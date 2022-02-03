@@ -21,6 +21,7 @@ These plasmids can be ordered [here](https://www.addgene.org/plasmids/articles/2
         Pre-barcoded destination vectors of pDEST-DHFR F[1,2] (C-term) and pDEST-DHFR F[3] (C-term) are available upon request. Please contact corresponding authors of the BFG-PCA paper (Link to be added).
 
 * Gateway LR clonase II
+* PI-PspI homing endonuclease (NEB)
 * Plasmid miniprep kit
 * Yeast transformation reagents/kits
 * 150mm petridish for bacteria and yeast (option)
